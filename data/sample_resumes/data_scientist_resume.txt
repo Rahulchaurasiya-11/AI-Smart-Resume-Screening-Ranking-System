@@ -1,0 +1,37 @@
+Aarav Sharma
+aarav.sharma@email.com | +91-9876543210 | linkedin.com/in/aaravsharma | github.com/aaravsharma-ai
+Bangalore, India
+
+SUMMARY
+Innovative Data Scientist and Machine Learning Engineer with 4+ years of experience designing, developing, and deploying predictive machine learning models, NLP pipelines, and deep learning architectures in production. Proven track record in leveraging Python, Scikit-Learn, PyTorch, and SQL to solve complex business problems and increase predictive precision by 32%.
+
+TECHNICAL SKILLS
+- Programming Languages: Python, SQL, R, Bash
+- Machine Learning & Deep Learning: Scikit-Learn, TensorFlow, PyTorch, Keras, XGBoost, LightGBM
+- NLP & LLMs: LangChain, HuggingFace Transformers, BERT, FAISS, NLTK, spaCy, Prompt Engineering
+- Data Engineering & Analysis: Pandas, NumPy, SciPy, Spark, PySpark, Matplotlib, Seaborn, Tableau
+- Databases & Cloud: PostgreSQL, MongoDB, Redis, AWS (S3, EC2, SageMaker), Docker, Git
+
+PROFESSIONAL EXPERIENCE
+Senior Data Scientist | DataTech Solutions Ltd | 2021 - Present
+- Architected and trained an end-to-end customer churn prediction pipeline using XGBoost and Scikit-Learn, achieving an 89% ROC-AUC score and saving $1.2M in annual subscriber retention.
+- Developed an automated resume parsing and candidate ranking NLP engine utilizing Sentence Transformers and FAISS vector search, reducing recruiter screening time by 60%.
+- Fine-tuned BERT-based Transformer models for multi-class sentiment analysis and topic modeling across 500k+ customer feedback reviews.
+- Designed automated CI/CD deployment pipelines on AWS SageMaker and Docker for real-time model inference serving 500+ requests per second.
+
+Associate Machine Learning Engineer | Analytics Corp | 2019 - 2021
+- Performed exploratory data analysis (EDA), outlier detection, and advanced feature engineering on large tabular datasets using Pandas and NumPy.
+- Built interactive analytics dashboards using Streamlit and Plotly for executive stakeholders.
+- Optimized database indexing and complex SQL queries in PostgreSQL, improving data retrieval speeds by 45%.
+
+KEY PROJECTS
+- Generative AI Document Q&A Assistant: Built a high-performance RAG system using LangChain, FAISS, and Gemini API to answer queries over 10,000+ technical PDF documents with source attribution.
+- Real-Time Fraud Detection System: Implemented an anomaly detection engine with Isolation Forests and Autoencoders processing streaming financial transactions with 94% precision.
+
+EDUCATION
+- Bachelor of Technology (B.Tech) in Computer Science & Engineering | IIT Bombay | 2015 - 2019
+
+CERTIFICATIONS
+- AWS Certified Machine Learning - Specialty
+- Deep Learning Specialization (Coursera / DeepLearning.AI)
+- Professional Data Scientist Certification (Datacamp)

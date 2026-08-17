@@ -1,0 +1,39 @@
+Rohan Verma
+rohan.verma@email.com | +91-9123456780 | linkedin.com/in/rohanverma-dev | github.com/rohan-java
+Hyderabad, India
+
+PROFESSIONAL SUMMARY
+Results-driven Full Stack Java Developer with 5+ years of hands-on experience developing highly scalable microservices, RESTful APIs, and enterprise cloud applications. Skilled in Core Java 17, Spring Boot, Hibernate/JPA, Microservices architecture, MySQL, Redis, Kafka, and React. Passionate about clean code, test-driven development (TDD), and performance optimization.
+
+CORE TECHNICAL SKILLS
+- Backend: Java (8/11/17), Spring Boot, Spring MVC, Spring Security, Spring Cloud, Hibernate, JPA
+- Architecture: Microservices, REST APIs, GraphQL, Event-Driven Architecture, Design Patterns
+- Frontend: React, JavaScript, HTML5, CSS3, Redux Toolkit, Tailwind CSS
+- Databases & Messaging: MySQL, PostgreSQL, Redis, Apache Kafka, RabbitMQ
+- Testing & Build: JUnit 5, Mockito, Testcontainers, Maven, Gradle
+- DevOps & Tools: Docker, Kubernetes, Jenkins, Git, Linux, Postman, JIRA
+
+WORK EXPERIENCE
+Senior Java Backend Engineer | FinTech Innovations | 2021 - Present
+- Architected and developed 8+ mission-critical financial microservices using Spring Boot, Spring Cloud, and MySQL handling 2M+ daily transactions with 99.99% uptime.
+- Integrated Apache Kafka for asynchronous transaction processing and event streaming, reducing request latency by 40%.
+- Implemented JWT and OAuth2-based authentication using Spring Security for enterprise-wide RBAC access management.
+- Spearheaded database query optimization and Redis distributed caching, improving API throughput from 350 to 1,200 RPS.
+- Mentored a team of 4 junior Java engineers and enforced 90%+ unit test coverage using JUnit and Mockito.
+
+Software Engineer | Enterprise Softwares Ltd | 2019 - 2021
+- Developed RESTful API endpoints and integrated Hibernate ORM mappings with PostgreSQL database schemas.
+- Built interactive frontend management portals using React and Bootstrap.
+- Automated build and deployment pipelines using Jenkins CI/CD and Docker containers.
+
+KEY PROJECTS
+- Microservices Banking Gateway: Developed a distributed banking ledger with distributed transactions using Saga pattern, Spring Boot, MySQL, and Kafka.
+- E-Commerce Inventory Service: Built a high-concurrency inventory locking system with Redis and PostgreSQL preventing race conditions during flash sales.
+
+EDUCATION
+- Bachelor of Engineering (B.E.) in Information Technology | NIT Trichy | 2015 - 2019
+
+CERTIFICATIONS
+- Oracle Certified Professional: Java SE 11 Developer
+- Spring Certified Professional (VMware)
+- Certified Kubernetes Application Developer (CKAD)

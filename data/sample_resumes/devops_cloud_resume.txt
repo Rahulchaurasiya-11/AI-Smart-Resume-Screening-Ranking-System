@@ -1,0 +1,39 @@
+Vikram Aditya
+vikram.aditya@email.com | +91-9988776655 | linkedin.com/in/vikram-devops | github.com/vikram-cloud
+Pune, India
+
+PROFESSIONAL SUMMARY
+Senior Cloud & DevOps Engineer with 4+ years of expertise in container orchestration, continuous integration & continuous delivery (CI/CD), infrastructure automation, and cloud infrastructure management across AWS and GCP. Proven experience automating complex multi-region Kubernetes deployments using Terraform and Helm.
+
+SKILLS & PROFICIENCIES
+- Cloud Platforms: Amazon Web Services (AWS - EC2, S3, RDS, EKS, VPC, IAM, Lambda), GCP
+- Containers & Orchestration: Docker, Docker Compose, Kubernetes, Helm, ArgoCD
+- Infrastructure as Code (IaC) & Automation: Terraform, Ansible, CloudFormation, Bash, Python
+- CI/CD Pipelines: Jenkins, GitLab CI, GitHub Actions, Maven
+- Monitoring & Observability: Prometheus, Grafana, ELK Stack (Elasticsearch, Logstash, Kibana)
+- Web Servers & OS: Nginx, Apache, Linux (Ubuntu, CentOS, RedHat)
+
+WORK EXPERIENCE
+Lead DevOps Engineer | CloudScale Tech | 2021 - Present
+- Automated multi-environment cloud infrastructure provisioning across 3 AWS accounts using modular Terraform scripts and GitOps workflows with ArgoCD.
+- Designed and maintained production-grade Kubernetes (EKS) clusters hosting 60+ microservices with automated horizontal pod autoscaling (HPA).
+- Built high-speed CI/CD pipelines in GitHub Actions and Jenkins, cutting production deployment time from 45 minutes to under 6 minutes.
+- Configured real-time system monitoring and alertmanager rules in Prometheus and Grafana, reducing Mean Time to Detection (MTTD) by 50%.
+- Implemented comprehensive IAM role policies, VPC security groups, and automated Trivy container vulnerability scans.
+
+Cloud Engineer | Infotech Solutions | 2019 - 2021
+- Migrated 15+ legacy on-premise applications to AWS EC2 and RDS with minimal downtime.
+- Configured automated database backup policies, snapshots, and disaster recovery procedures.
+- Wrote custom Python and Bash automation scripts for routine system maintenance and log rotation.
+
+PROJECTS
+- Automated Kubernetes GitOps Infrastructure: Designed a zero-touch deployment platform with Terraform, EKS, and ArgoCD deploying canary releases safely.
+- Multi-Region Disaster Recovery Architecture: Built an automated active-passive failover mechanism using Route53 and S3 cross-region replication.
+
+EDUCATION
+- Bachelor of Technology (B.Tech) in Computer Science | BITS Pilani | 2015 - 2019
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect - Associate
+- Certified Kubernetes Administrator (CKA)
+- HashiCorp Certified: Terraform Associate
